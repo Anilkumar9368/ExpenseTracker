@@ -6,7 +6,7 @@ import { useNavigate } from "react-router-dom";
 import { toast, ToastContainer } from "react-toastify";
 import axios from "axios";
 
-const BASE_URL = "http://localhost:4000/api";
+const BASE_URL = "https://expensetracker-w75z.onrender.com/api";
 
 // IMPORTANT
 Modal.setAppElement("#root");

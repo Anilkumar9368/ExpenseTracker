@@ -15,7 +15,7 @@ import Income from "./pages/Income.jsx";
 import Expense from "./pages/Expense.jsx";
 import Profile from "./pages/Profile.jsx";
 
-const API_URL = "http://localhost:4000";
+const API_URL = "https://expensetracker-w75z.onrender.com";
 
 // to get transaction from localstorage
 const getTransactionsFromStorage = () => {
